@@ -1,0 +1,423 @@
+{
+  "seed": 503,
+  "cv": "StratifiedKFold(6, shuffle=True, random_state=503)",
+  "selection_metric": "f1",
+  "partitions": {
+    "76_24": {
+      "train_rows": 583,
+      "test_rows": 185,
+      "models": {
+        "RF_default": {
+          "test_scores": {
+            "accuracy": 0.7243243243243244,
+            "balanced_accuracy": 0.6711538461538462,
+            "precision": 0.64,
+            "recall_sensitivity": 0.49230769230769234,
+            "specificity": 0.85,
+            "f1": 0.5565217391304348,
+            "roc_auc": 0.8053205128205129,
+            "average_precision": 0.6379383812870312,
+            "mcc": 0.3679697126146518,
+            "log_loss": 0.5109759148058598,
+            "confusion_counts": {
+              "tn": 102,
+              "fp": 18,
+              "fn": 33,
+              "tp": 32
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 18,
+              "feature_means": {
+                "pregnancies": 5.1875,
+                "glucose": 149.6875,
+                "pressure": 74.6875,
+                "skin_thickness": 29.0,
+                "insulin": 184.44444444444446,
+                "bmi": 33.40555555555556,
+                "pedigree": 0.5254444444444445,
+                "age": 38.411764705882355
+              }
+            },
+            "false_negatives": {
+              "count": 33,
+              "feature_means": {
+                "pregnancies": 4.454545454545454,
+                "glucose": 114.33333333333333,
+                "pressure": 72.93548387096774,
+                "skin_thickness": 29.875,
+                "insulin": 183.85714285714286,
+                "bmi": 34.25454545454546,
+                "pedigree": 0.5100303030303031,
+                "age": 34.90909090909091
+              }
+            }
+          }
+        },
+        "RF_tuned": {
+          "test_scores": {
+            "accuracy": 0.7675675675675676,
+            "balanced_accuracy": 0.7150641025641026,
+            "precision": 0.7291666666666666,
+            "recall_sensitivity": 0.5384615384615384,
+            "specificity": 0.8916666666666667,
+            "f1": 0.6194690265486725,
+            "roc_auc": 0.8314102564102565,
+            "average_precision": 0.6828616286970847,
+            "mcc": 0.46845116235887213,
+            "log_loss": 0.48689375989979367,
+            "confusion_counts": {
+              "tn": 107,
+              "fp": 13,
+              "fn": 30,
+              "tp": 35
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 13,
+              "feature_means": {
+                "pregnancies": 4.666666666666667,
+                "glucose": 159.27272727272728,
+                "pressure": 77.27272727272727,
+                "skin_thickness": 28.88888888888889,
+                "insulin": 192.5,
+                "bmi": 35.06923076923077,
+                "pedigree": 0.5957692307692308,
+                "age": 37.583333333333336
+              }
+            },
+            "false_negatives": {
+              "count": 30,
+              "feature_means": {
+                "pregnancies": 4.633333333333334,
+                "glucose": 109.82142857142857,
+                "pressure": 73.17857142857143,
+                "skin_thickness": 29.7,
+                "insulin": 154.08333333333334,
+                "bmi": 33.989655172413784,
+                "pedigree": 0.5038666666666666,
+                "age": 35.56666666666667
+              }
+            }
+          },
+          "best_params": {
+            "model__max_depth": 5,
+            "model__n_estimators": 200
+          },
+          "best_cv_f1": 0.6248160064798435
+        },
+        "XGB_default": {
+          "test_scores": {
+            "accuracy": 0.7567567567567568,
+            "balanced_accuracy": 0.7173076923076923,
+            "precision": 0.6785714285714286,
+            "recall_sensitivity": 0.5846153846153846,
+            "specificity": 0.85,
+            "f1": 0.628099173553719,
+            "roc_auc": 0.7843589743589744,
+            "average_precision": 0.6279340424676009,
+            "mcc": 0.4516099773965693,
+            "log_loss": 0.7532294272002252,
+            "confusion_counts": {
+              "tn": 102,
+              "fp": 18,
+              "fn": 27,
+              "tp": 38
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 18,
+              "feature_means": {
+                "pregnancies": 4.1875,
+                "glucose": 145.8125,
+                "pressure": 74.9375,
+                "skin_thickness": 33.27272727272727,
+                "insulin": 172.8,
+                "bmi": 35.08888888888888,
+                "pedigree": 0.5006111111111111,
+                "age": 37.388888888888886
+              }
+            },
+            "false_negatives": {
+              "count": 27,
+              "feature_means": {
+                "pregnancies": 5.592592592592593,
+                "glucose": 113.75,
+                "pressure": 74.68,
+                "skin_thickness": 30.5,
+                "insulin": 208.125,
+                "bmi": 34.54074074074074,
+                "pedigree": 0.5041481481481481,
+                "age": 36.370370370370374
+              }
+            }
+          }
+        },
+        "XGB_tuned": {
+          "test_scores": {
+            "accuracy": 0.7567567567567568,
+            "balanced_accuracy": 0.7137820512820512,
+            "precision": 0.6851851851851852,
+            "recall_sensitivity": 0.5692307692307692,
+            "specificity": 0.8583333333333333,
+            "f1": 0.6218487394957983,
+            "roc_auc": 0.7844871794871795,
+            "average_precision": 0.6321330059627116,
+            "mcc": 0.44896864220230814,
+            "log_loss": 0.8127933227680068,
+            "confusion_counts": {
+              "tn": 103,
+              "fp": 17,
+              "fn": 28,
+              "tp": 37
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 17,
+              "feature_means": {
+                "pregnancies": 4.666666666666667,
+                "glucose": 150.66666666666666,
+                "pressure": 77.26666666666667,
+                "skin_thickness": 29.5,
+                "insulin": 197.77777777777777,
+                "bmi": 35.38823529411764,
+                "pedigree": 0.5664117647058823,
+                "age": 37.9375
+              }
+            },
+            "false_negatives": {
+              "count": 28,
+              "feature_means": {
+                "pregnancies": 5.142857142857143,
+                "glucose": 112.48,
+                "pressure": 75.42307692307692,
+                "skin_thickness": 31.15,
+                "insulin": 191.54545454545453,
+                "bmi": 34.73571428571428,
+                "pedigree": 0.5155,
+                "age": 36.214285714285715
+              }
+            }
+          },
+          "best_params": {
+            "model__max_depth": 5,
+            "model__n_estimators": 200
+          },
+          "best_cv_f1": 0.6069194685105086
+        }
+      }
+    },
+    "62_38": {
+      "train_rows": 476,
+      "test_rows": 292,
+      "models": {
+        "RF_default": {
+          "test_scores": {
+            "accuracy": 0.7636986301369864,
+            "balanced_accuracy": 0.720794633642931,
+            "precision": 0.6941176470588235,
+            "recall_sensitivity": 0.5784313725490197,
+            "specificity": 0.8631578947368421,
+            "f1": 0.6310160427807486,
+            "roc_auc": 0.8280443756449948,
+            "average_precision": 0.6726962929616669,
+            "mcc": 0.4634477309714263,
+            "log_loss": 0.4868086706564495,
+            "confusion_counts": {
+              "tn": 164,
+              "fp": 26,
+              "fn": 43,
+              "tp": 59
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 26,
+              "feature_means": {
+                "pregnancies": 5.0,
+                "glucose": 146.75,
+                "pressure": 75.04545454545455,
+                "skin_thickness": 31.133333333333333,
+                "insulin": 254.21428571428572,
+                "bmi": 35.431999999999995,
+                "pedigree": 0.4301538461538462,
+                "age": 36.92307692307692
+              }
+            },
+            "false_negatives": {
+              "count": 43,
+              "feature_means": {
+                "pregnancies": 4.9523809523809526,
+                "glucose": 113.48717948717949,
+                "pressure": 74.875,
+                "skin_thickness": 31.34375,
+                "insulin": 145.75,
+                "bmi": 33.57906976744186,
+                "pedigree": 0.522906976744186,
+                "age": 35.25581395348837
+              }
+            }
+          }
+        },
+        "RF_tuned": {
+          "test_scores": {
+            "accuracy": 0.7773972602739726,
+            "balanced_accuracy": 0.7381320949432404,
+            "precision": 0.7126436781609196,
+            "recall_sensitivity": 0.6078431372549019,
+            "specificity": 0.868421052631579,
+            "f1": 0.656084656084656,
+            "roc_auc": 0.8493808049535604,
+            "average_precision": 0.716649746961534,
+            "mcc": 0.4964645667420807,
+            "log_loss": 0.46772163771350045,
+            "confusion_counts": {
+              "tn": 165,
+              "fp": 25,
+              "fn": 40,
+              "tp": 62
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 25,
+              "feature_means": {
+                "pregnancies": 4.458333333333333,
+                "glucose": 149.82608695652175,
+                "pressure": 79.33333333333333,
+                "skin_thickness": 33.23529411764706,
+                "insulin": 242.8,
+                "bmi": 36.891666666666666,
+                "pedigree": 0.52556,
+                "age": 37.833333333333336
+              }
+            },
+            "false_negatives": {
+              "count": 40,
+              "feature_means": {
+                "pregnancies": 4.512820512820513,
+                "glucose": 113.5,
+                "pressure": 73.64864864864865,
+                "skin_thickness": 31.466666666666665,
+                "insulin": 140.73684210526315,
+                "bmi": 33.475,
+                "pedigree": 0.5155000000000001,
+                "age": 34.175
+              }
+            }
+          },
+          "best_params": {
+            "model__max_depth": 5,
+            "model__n_estimators": 100
+          },
+          "best_cv_f1": 0.6077453251832133
+        },
+        "XGB_default": {
+          "test_scores": {
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7284313725490197,
+            "precision": 0.638095238095238,
+            "recall_sensitivity": 0.6568627450980392,
+            "specificity": 0.8,
+            "f1": 0.6473429951690821,
+            "roc_auc": 0.8014447884416925,
+            "average_precision": 0.6275895492293004,
+            "mcc": 0.4538864088866748,
+            "log_loss": 0.7254205503285407,
+            "confusion_counts": {
+              "tn": 152,
+              "fp": 38,
+              "fn": 35,
+              "tp": 67
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 38,
+              "feature_means": {
+                "pregnancies": 4.8108108108108105,
+                "glucose": 139.3235294117647,
+                "pressure": 75.84848484848484,
+                "skin_thickness": 32.04761904761905,
+                "insulin": 241.11764705882354,
+                "bmi": 34.67567567567568,
+                "pedigree": 0.453921052631579,
+                "age": 38.86486486486486
+              }
+            },
+            "false_negatives": {
+              "count": 35,
+              "feature_means": {
+                "pregnancies": 4.794117647058823,
+                "glucose": 118.25806451612904,
+                "pressure": 73.9375,
+                "skin_thickness": 32.88,
+                "insulin": 144.71428571428572,
+                "bmi": 33.0,
+                "pedigree": 0.5034857142857144,
+                "age": 33.857142857142854
+              }
+            }
+          }
+        },
+        "XGB_tuned": {
+          "test_scores": {
+            "accuracy": 0.7191780821917808,
+            "balanced_accuracy": 0.6956656346749226,
+            "precision": 0.5943396226415094,
+            "recall_sensitivity": 0.6176470588235294,
+            "specificity": 0.7736842105263158,
+            "f1": 0.6057692307692307,
+            "roc_auc": 0.7951496388028897,
+            "average_precision": 0.618649104300951,
+            "mcc": 0.3879824071824405,
+            "log_loss": 0.7284418557798574,
+            "confusion_counts": {
+              "tn": 147,
+              "fp": 43,
+              "fn": 39,
+              "tp": 63
+            }
+          },
+          "masked_error_feature_means": {
+            "false_positives": {
+              "count": 43,
+              "feature_means": {
+                "pregnancies": 4.658536585365853,
+                "glucose": 136.8684210526316,
+                "pressure": 76.52777777777777,
+                "skin_thickness": 31.625,
+                "insulin": 223.65,
+                "bmi": 34.68292682926829,
+                "pedigree": 0.43918604651162796,
+                "age": 38.523809523809526
+              }
+            },
+            "false_negatives": {
+              "count": 39,
+              "feature_means": {
+                "pregnancies": 5.2631578947368425,
+                "glucose": 118.08571428571429,
+                "pressure": 77.97222222222223,
+                "skin_thickness": 33.81481481481482,
+                "insulin": 147.0625,
+                "bmi": 33.756410256410255,
+                "pedigree": 0.5112820512820513,
+                "age": 36.35897435897436
+              }
+            }
+          },
+          "best_params": {
+            "model__max_depth": 5,
+            "model__n_estimators": 100
+          },
+          "best_cv_f1": 0.5734810419741098
+        }
+      }
+    }
+  }
+}
